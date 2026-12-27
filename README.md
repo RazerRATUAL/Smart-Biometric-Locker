@@ -1,2 +1,2 @@
 # Smart-Biometric-Locker
-A 3ed year project made for the micro-processors class. 
+A 3rd year project made for the micro-processors class. 
